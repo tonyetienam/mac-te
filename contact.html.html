@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - MAC-TE Engineering</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header id="header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo"><img src="logo.png" alt="MAC-TE Logo" /></a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html" class="btn btn-gold">Contact</a>
+            </nav>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="text-center fade-up">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle mx-auto">Get in touch with our team to discuss your next project.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-up">
+                    <div class="contact-item"><i class="fas fa-location-dot"></i><div class="detail">No. 33 Jubrila Street, Off Johnson Bus Stop, Ijesha, Lagos <small>Visit our office</small></div></div>
+                    <div class="contact-item"><i class="fas fa-envelope"></i><div class="detail">macplus.te@gmail.com <small>Email us anytime</small></div></div>
+                    <div class="contact-item"><i class="fas fa-phone"></i><div class="detail">+234 706 567 7217 &middot; +234 704 908 9476 &middot; +234 806 973 6971 <small>Call or WhatsApp</small></div></div>
+                    <div style="margin-top:8px;"><a href="mailto:macplus.te@gmail.com" class="btn btn-gold" style="width:auto;"><i class="fas fa-paper-plane"></i> Send Email</a></div>
+                </div>
+                <div class="contact-form fade-up fade-up-delay-1">
+                    <h4>Send a Message</h4>
+                    <form id="contactForm" action="https://formspree.io/f/mzdqnldd" method="POST">
+                        <div class="form-group"><input type="text" name="name" placeholder="Your Name" required /></div>
+                        <div class="form-group"><input type="email" name="email" placeholder="Your Email" required /></div>
+                        <div class="form-group"><input type="text" name="subject" placeholder="Subject" /></div>
+                        <div class="form-group"><textarea name="message" placeholder="Tell us about your project..." required></textarea></div>
+                        <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-container fade-up">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.5165!2d3.3599!3d6.5755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8e0b7e2b0c0b%3A0x9c8e6e5c5f4e5d!2s33%20Jubrila%20St%2C%20Ijesha%2C%20Lagos%2C%20Nigeria!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-brand"><img src="logo.png" alt="MAC-TE Logo" /></div>
+            <p>&copy; 2026 MAC-TE Eng. and Tech. Ent. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/2347065677217" target="_blank" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+    <script src="script.js"></script>
+</body>
+</html>

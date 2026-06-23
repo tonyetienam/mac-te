@@ -1,0 +1,5 @@
+/services /services.html 200
+/projects /projects.html 200
+/careers /careers.html 200
+/contact /contact.html 200
+/* /index.html 404

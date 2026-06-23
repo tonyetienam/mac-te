@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Projects - MAC-TE Engineering</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header id="header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo"><img src="logo.png" alt="MAC-TE Logo" /></a>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="careers.html">Careers</a>
+                <a href="contact.html" class="btn btn-gold">Contact</a>
+            </nav>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- PROJECTS -->
+    <section class="projects section-padding" id="projects">
+        <div class="container">
+            <div class="text-center fade-up">
+                <h2 class="section-title">Our Projects</h2>
+                <p class="section-subtitle mx-auto">Recent works demonstrating our quality and reliability.</p>
+            </div>
+            <div class="projects-table-wrap fade-up">
+                <table class="projects-table">
+                    <thead><tr><th>S/N</th><th>Title</th><th>Client</th><th>Year</th></tr></thead>
+                    <tbody id="projectsTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <div class="text-center fade-up"><h2 class="section-title">Gallery</h2></div>
+            <div class="carousel-container fade-up">
+                <div class="carousel-track" id="carouselTrack"></div>
+                <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <div class="lightbox-content-wrapper">
+            <button class="lightbox-btn lb-prev" id="lbPrevBtn"><i class="fas fa-chevron-left"></i></button>
+            <img class="lightbox-img" id="lightboxImg" src="" alt="Expanded view" />
+            <button class="lightbox-btn lb-next" id="lbNextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-brand"><img src="logo.png" alt="MAC-TE Logo" /></div>
+            <p>&copy; 2026 MAC-TE Eng. and Tech. Ent. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/2347065677217" target="_blank" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+    <script src="script.js"></script>
+</body>
+</html>
